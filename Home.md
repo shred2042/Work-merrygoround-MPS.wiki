@@ -2,7 +2,7 @@
 
 # Description
 
-This project is a school assignment. It's a word building game for Android where the player creates words from randomly-generated letters. It's written in Java.
+This project is a school assignment. It's a word building game for Android where the player creates words from randomly-generated letters. It's written using the Java Android SDK.
 
 This is the assignment:
 
